@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <link rel="stylesheet" href="./css/style.css">
+         <link rel="stylesheet" href="./css/home.css" />
+         <link rel="stylesheet" href="./css/cart.css">
+         <!-- Icons -->
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    </head>
+    <body>
+        <header class="header">
+          <a href="./Home.html" class="logo">MyShop</a>
+       
+           <div class="search-box">
+            <input type="text" placeholder="Search products..." id="searchInput">
+            <button id="searchBtn"><i class="fas fa-search"></i></button>
+          </div>
+
+         <div class="header-icons">
+          <a href="./Login&register.html" class="icon-link"><i class="fas fa-user"></i></a>
+          <button class="icon-link" id="cartBtn">
+            <i class="fas fa-shopping-cart"></i>
+            <span id="cartCount">0</span>
+          </button>
+
+          </div>
+        </header>
+       <section style="display: flex">
+        <article style="padding-left: 10px;">
+            <h3>Enter Your Information</h3>
+          <form action="orderDetails.html" id="customerInfo" method="get">
+            <label for="Fname">FirstName <span style ="color:red">*</span></label>
+            <br>
+            <input type ="text" name="Fname" id="fname">
+            <p id="fnameError"></p>
+            <label for="Lname">LastName <span style ="color:red">*</span></label>
+            <br>
+            <input type ="text" name="Lname" id="lname">
+            <p id="lnameError"></p>
+            <label for="Cety">Cety <span style ="color:red">*</span></label>
+            <br>
+            <input type ="text" name="Cety" id="city">
+            <p id="cityError"></p>
+            <label for="Address">Address <span style ="color:red">*</span></label>
+            <br>
+            <input type ="text" name="Address" id="address">
+            <p id="addressError"></p>
+            <label for="Phone">Phone <span style ="color:red">*</span></label>
+            <br>
+            <input type ="text" name="Phone" id="phone1">
+            <p id="phone1Error"></p>
+            <label for="Email">Email </label>
+            <br>
+            <input type ="email" name="Email" id="email">
+            <p id="emailError"></p>
+            <label for="Phone2">Phone2</label>
+            <br>
+            <input type ="text" name="Phone2" id="phone2">
+            <p id="phone2Error"></p>
+            <input type ="radio" name="payment" id ="cashPayment">
+            <label for="payment">Cash on Delivary</label>
+            <div id="cash" style="display: none;padding:10px">
+                <span>delivary = 125 EGP</span>
+                <br>
+               <button>send Photo about payment of delivary </button> 
+            </div>
+            <br>
+            <input type ="radio" name="payment" id ="instaPayment">
+            <label for="payment">Payment by InstaPay</label>
+            <div id="insta" style="display: none;padding:10px"> 
+                <span>Total price</span>
+                 <span id="iprice"></span>
+                 <br>
+                 <button>send Photo about payment </button>
+            </div>
+            <br>
+            <input type ="radio" name="payment" id="vodPayment">
+            <label for="payment">Payment by Vodafon Cash</label>
+            <div id="vodCash" style="display: none; padding:10px">
+                <span>Total price</span>
+                 <span id="tprice"></span>
+                 <br>
+                 <button>send Photo about payment </button>
+            </div>
+            <br><br>
+            <button style="background-color: #3fb6a8; padding:10px">Confirm Order</button>
+            
+
+          </form>
+         </article>
+         <article id="YourOrder" >
+            <h4>Order Details</h4>
+            <div id="orderDetails">
+            </div>
+            <div id="OrderTotalPrice"></div>
+         </article>
+        </section>
+
+        <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-container">
+      
+      <div class="footer-section">
+        <a href="./Home.html" class="logo">MyShop</a>
+        <p>We provide high-quality products with modern style and comfort.</p>
+      </div>
+
+      <div class="footer-section">
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="./Home.html">Home</a></li>
+          <li><a href="shop.html">Shop</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-section">
+        <h3>Follow Us</h3>
+        <div class="social-icons">
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2025 MyShop. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+    <script src="./js/checkOut.js"></script>
+    </body>
+</html>

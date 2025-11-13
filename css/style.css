@@ -1,0 +1,28 @@
+body{
+    background-color: rgb(236, 228, 218);
+}
+form > p{
+    font-size:10 ;
+    color: red
+}
+
+#YourOrder,#YourInfo {
+   
+    border: 1px solid black;
+    margin-left: 50px;
+    margin-top: 20px;
+    text-align: center;
+    padding: 10px;
+
+
+}
+
+#YourOrder >div,#YourInfo>div{
+    width: 400px;
+    background-color:  #3fb6a8;
+    color: rgb(31, 28, 28);
+    border-radius: 5px;
+    padding: 10px;
+    margin: 5px;
+    
+}

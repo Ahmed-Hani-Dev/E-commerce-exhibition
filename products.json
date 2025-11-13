@@ -1,0 +1,209 @@
+[
+  {
+    "id": 0,
+    "img": "img/product/0.png",
+    "name": "SAMSUNG 55 Inch UHD 4K Smart TV With Receiver",
+    "description":"Samsung 55 UHD 4K Smart TV Resolution: 4K UHD (3840x2160) Smart Features: Built-in apps & voice control HDR: Crystal clear picture quality Receiver: Built-in Ports: HDMI, USB, Wi-Fi" ,
+    "price": 350,
+    "catetory":"electronics"
+  },
+  {
+    "id": 1,
+    "img": "img/product/1.png",
+    "name": "Redmi 13C Dual SIM with 6GB RAM",
+    "description":"Redmi 13C (6GB RAM, Dual SIM) Display: 6.74” HD+ (90Hz) Processor: MediaTek Helio G85  Cameras: 50MP (main) + 2MP + 0.3MP | 8MP (front) Battery: 5000mAh, 18W fast chargin Storage: 128GB/256GB, expandable Extras: Side fingerprint, USB-C, NFC (varies by region)" ,
+    "price": 280,
+    "catetory":"mobiles"
+  },
+  {
+    "id": 2,
+    "img": "img/product/2.png",
+    "name": "Dell Laptop Latitude 5530 Core i7-1255U 8GB SSD",
+    "description":"Dell Latitude 5530 Laptop Processor: Intel Core i7-1255U RAM: 8GB Storage: SSD (Fast Performance)Display: Business-grade durability Ideal for: Work & multitasking" ,
+    "price": 400,
+    "catetory":"electronics"
+  },
+  {
+    "id": 3,
+    "img": "img/product/3.png",
+    "name": "Canon EOS RP Mirrorless Camera",
+    "description":"Canon EOS RP Mirrorless Camera Sensor: 26.2MP Full-Frame CMOS Processor: DIGIC 8 Autofocus: Dual Pixel AF Video: 4K UHD Lightweight & Compact" ,
+    "price": 530,
+    "catetory":"electronics"
+  },
+  {
+    "id": 4,
+    "img": "img/product/4.png",
+    "name": "OPPO A18 128GB 4GB Glowing Black",
+    "description":"OPPO A18 (128GB, 4GB RAM) - Glowing Black Display: 6.56 HD+ Processor: MediaTek Helio G85 Camera: 8MP Rear | 5MP Front Battery: 5000mAh Storage: 128GB, Expandable" ,
+    "price": 250,
+    "catetory":"mobiles"
+  },
+  {
+    "id": 5,
+    "img": "img/product/5.png",
+    "name": "Samsung 27-Inch G55C Odyssey QHD 4k",
+    "description":"Samsung 27 G55C Odyssey QHD 4K Gaming Monitor Resolution: QHD (2560 x 1440) Refresh Rate: 165Hz Response Time: 1ms Panel: Curved VA Features: FreeSync Premium, HDR10" ,
+    "price": 280,
+    "catetory":"electronics"
+  },
+  {
+    "id": 6,
+    "img": "img/product/6.png",
+    "name": "Infinix Smart (Galaxy White, 4GB RAM, 64GB Storage)",
+    "description":"Infinix Smart (Galaxy White, 4GB RAM, 64GB Storage) Display: 6.6-inch HD+ Processor: Octa-core Camera: 13MP AI Dual Rear, 8MP Front Battery: 5000mAh OS: Android" ,
+    "price": 220,
+    "old_price": 300,
+    "catetory":"mobiles"
+  },
+  {
+    "id": 7,
+    "img": "img/product/7.png",
+    "name": "HP Victus Gaming Laptop 8RAM SSD",
+    "description":"HP Victus Gaming Laptop (8GB RAM, SSD) Processor: Powerful for gaming & multitasking Display: High-refresh-rate for smooth visuals Storage: Fast SSD for quick load times RAM: 8GB for efficient performance Graphics: Dedicated GPU for immersive gameplay" ,
+    "price": 370,
+    "catetory":"electronics"
+  },
+  {
+    "id": 8,
+    "img": "img/product/8.png",
+    "name": "Xiaomi Redmi 13C Dual SIM 8GB",
+    "description":"Xiaomi Redmi 13C (Dual SIM, 8GB RAM) Display: Large & vibrant for a great viewing experience Processor: Smooth performance for daily tasks Camera: High-quality shots with AI features Battery: Long-lasting for all-day use Storage: Ample space for apps & media" ,
+    "price": 320,
+    "catetory":"mobiles"
+  },
+  {
+    "id": 9,
+    "img": "img/product/9.png",
+    "name": "Handheld Barcode Scanner 1D/2D/QR Code",
+    "description":"Handheld Barcode Scanner (1D/2D/QR Code) Supports: 1D, 2D, and QR codes Fast Scanning: High-speed & accurate Connectivity: USB/Wireless options available Durability: Lightweight & rugged design" ,
+    "price": 80,
+    "old_price": 100,
+    "catetory":"electronics"
+  },
+  {
+    "id": 10,
+    "img": "img/product/10.png",
+    "name": "Large Venue building mapping Projector",
+    "description":"Large Venue Mapping Projector High Brightness: Ideal for large venues & events 4K/HD Resolution: Crisp and detailed visuals Edge Blending & Warping: Perfect for projection mapping Long Lamp Life: Reliable for extended use Versatile Connectivity: Supports multiple inputs" ,
+    "price": 300,
+    "catetory":"electronics"
+  },
+  {
+    "id": 11,
+    "img": "img/product/11.png",
+    "name": "Infinix Hot 40i (RAM: 4+4GB, 128GB)",
+    "description":"Infinix Hot 40i RAM: 4GB + 4GB Extended Storage: 128GB Display: Smooth & vibrant Camera: AI-enhanced for sharp photos Battery: Long-lasting with fast charging" ,
+    "price": 260,
+    "old_price": 300,
+    "catetory":"mobiles"
+  },
+  {
+    "id": 12,
+    "img": "img/product/12.png",
+    "name": "HP DeskJet 2710 Printer, All-in-One",
+    "description":"HP DeskJet 2710 All-in-One Printer Functions: Print, Scan, Copy Connectivity: Wireless & USB Ink: Affordable HP cartridges Usage: Perfect for home & small offices" ,
+    "price": 370,
+    "catetory":"electronics"
+  },
+  {
+    "id": 13,
+    "img": "img/product/13.png",
+    "name": "Fuzzy Logic Rice Cooker DIGITAL-JAR 1.8L 940W – HD4515/67",
+    "description":"Fuzzy Logic Digital Rice Cooker (HD4515/67) Capacity: 1.8L (Ideal for families) Power: 940W for fast cooking Technology: Fuzzy Logic for precise cooking Functions: Multiple presets, keep-warm feature" ,
+    "price": 490,
+    "catetory":"appliances"
+  },
+  {
+    "id": 14,
+    "img": "img/product/14.png",
+    "name": "Sencor STS 5070SS Electric Toaster for Four Slices",
+    "description":"Redmi 13C (6GB RAM, Dual SIM) Display: 6.74” HD+ (90Hz) Processor: MediaTek Helio G85  Cameras: 50MP (main) + 2MP + 0.3MP | 8MP (front) Battery: 5000mAh, 18W fast chargin Storage: 128GB/256GB, expandable Extras: Side fingerprint, USB-C, NFC (varies by region)" ,
+    "price": 340,
+    "catetory":"appliances"
+  },
+  {
+    "id": 15,
+    "img": "img/product/15.png",
+    "name": "Infinix Smart 6 Plus (Miracle Black)",
+    "description":"Sencor STS 5070SS Electric Toaster Capacity: Toasts 4 slices at once Settings: Adjustable browning levels Functions: Defrost, reheat, and cancel Design: Stainless steel body for durability" ,
+    "price": 240,
+    "old_price": 300,
+    "catetory":"mobiles"
+  },
+  {
+    "id": 16,
+    "img": "img/product/16.png",
+    "name": "Washing Machine 959 Series 8kg Senator Aqua SX, Silver",
+    "description":"Washing Machine 959 Series 8kg Senator Aqua SX (Silver) Capacity: 8kg Technology: Aqua Energy for better fabric care Features: Multiple wash programs, energy-efficient Design: Sleek silver finish" ,
+    "price": 600,
+    "old_price": 700,
+    "catetory":"appliances"
+  },
+  {
+    "id": 17,
+    "img": "img/product/17.png",
+    "name": "HIKVISION PTZ Camera 4K Outdoo",
+    "description":"HIKVISION PTZ 4K Outdoor Camera Resolution: 4K Ultra HD for crystal-clear images PTZ: Pan, Tilt, Zoom for wide coverage Weatherproof: Built for outdoor durability Night Vision: High-quality infrared for low-light monitoring" ,
+    "price": 185,
+    "catetory":"electronics"
+  },
+  {
+    "id": 18,
+    "img": "img/product/18.png",
+    "name": "OPPO Reno11 5G 256GB 12GB",
+    "description":"OPPO Reno11 5G (256GB, 12GB RAM) Performance: 5G connectivity, powerful 12GB RAM Storage: 256GB for all your files & apps Camera: High-resolution AI-powered lenses Display: Smooth, vibrant screen for an immersive experience" ,
+    "price": 225,
+    "catetory":"mobiles"
+  },
+  {
+    "id": 19,
+    "img": "img/product/19.png",
+    "name": "VIVAX kettle WH-175L with a capacity of 1.7 ",
+    "description":"VIVAX WH-175L Kettle (1.7L Capacity) Capacity: 1.7 liters, ideal for multiple cups Fast Boiling: Quick heating for convenience Safety Features: Auto shut-off & boil-dry protection Design: Sleek and compact for any kitchen" ,
+    "price": 140,
+    "catetory":"appliances"
+  },
+  {
+    "id": 20,
+    "img": "img/product/20.png",
+    "name": "Kenstar Ester ABS Plastic 750W Mixer Grinder",
+    "description":"Kenstar Ester 750W Mixer Grinder Powerful 750W motor for efficient grinding Durable ABS plastic body for longevity Multiple jars for wet & dry grinding Sturdy stainless steel blades for precision" ,
+    "price": 280,
+    "old_price": 330,
+    "catetory":"appliances"
+  },
+  {
+    "id": 21,
+    "img": "img/product/21.png",
+    "name": "Multifunctional Food Processor",
+    "description":"Multifunctional Food Processor Versatile functions: Chopping, blending, slicing & more Powerful motor for fast & efficient processing Multiple attachments for various tasks Compact & easy to clean design" ,
+    "price": 350,
+    "catetory":"appliances"
+  },
+  {
+    "id": 22,
+    "img": "img/product/22.png",
+    "name": "Zanussi Washing Machine 8 Kg 1200 RPM ",
+    "description":"Zanussi 8Kg Washing Machine (1200 RPM) Large 8Kg capacity for family-sized loads 1200 RPM spin speed for faster drying Energy-efficient & gentle on fabrics Multiple wash programs for different needs" ,
+    "price": 580,
+    "catetory":"appliances"
+  },
+  {
+    "id": 23,
+    "img": "img/product/23.png",
+    "name": "Sharp 42 Lt Electronic Oven Convection",
+    "description":"Sharp 42L Electronic Convection Oven 42-liter capacity for versatile cooking Convection technology for even baking & roasting Electronic controls for precise temperature settings Multiple cooking modes for convenience" ,
+    "price": 400,
+    "catetory":"appliances"
+  },
+  {
+    "id": 24,
+    "img": "img/product/24.png",
+    "name": "Lenovo Monitor Legion R27fc-30 Gaming Curved",
+    "description":"Lenovo Legion R27fc-30 Gaming Monitor 27-inch curved display for immersive gameplay Full HD resolution with 165Hz refresh rate 1ms response time for ultra-smooth performance AMD FreeSync Premium for tear-free gaming" ,
+    "price": 300,
+    "old_price": 380,
+    "catetory":"electronics"
+  }
+]

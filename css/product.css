@@ -1,0 +1,248 @@
+.cart-modal {
+  display: none; 
+  position: fixed;
+  top: 60px; 
+  right: 0;
+  width: 400px;
+  max-height: 90vh; 
+  background: #fff;
+  box-shadow: -4px 0 15px rgba(0,0,0,0.2);
+  z-index: 9999;
+  padding: 20px;
+  border-radius: 8px 0 0 8px;
+  overflow: hidden;
+}
+
+.cart-content {
+  display: flex;
+  flex-direction: column;
+  max-height: 100%;
+}
+
+.cart-content h2 {
+  margin: 0 0 15px;
+  font-size: 20px;
+  font-weight: bold;
+  border-bottom: 1px solid #ddd;
+  padding-bottom: 10px;
+}
+
+.close-btn {
+  font-size: 22px;
+  font-weight: bold;
+  cursor: pointer;
+  float: right;
+  color: red;
+}
+
+#cartItems {
+  flex: 1;
+  max-height: 400px; 
+  overflow-y: auto;
+  margin-bottom: 15px;
+  padding-right: 5px;
+}
+
+#cartItems::-webkit-scrollbar {
+  width: 6px;
+}
+#cartItems::-webkit-scrollbar-thumb {
+  background: #bbb;
+  border-radius: 4px;
+}
+#cartItems::-webkit-scrollbar-thumb:hover {
+  background: #888;
+}
+
+.cart-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border: 1px solid #2a9d8f;
+  border-radius: 8px;
+  padding: 10px;
+  margin-bottom: 10px;
+}
+
+.cart-item img {
+  width: 60px;
+  height: 60px;
+  object-fit: contain;
+  margin-right: 10px;
+}
+
+.cart-info {
+  flex: 1;
+  margin-right: 10px;
+}
+
+.cart-info strong {
+  display: block;
+  font-size: 14px;
+}
+
+.cart-actions {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.cart-actions button {
+  border: 1px solid #ccc;
+  background: #fff;
+  cursor: pointer;
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+.cart-actions .delete-btn {
+  border: none;
+  background: transparent;
+  font-size: 18px;
+  cursor: pointer;
+  color: #444;
+}
+
+.checkout-btn {
+  margin-top: auto; 
+  width: 100%;
+  padding: 12px;
+  background: #000;
+  color: #000000;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+.checkout-btn:hover {
+  background: #333;
+}
+
+
+/* Product Box */
+
+main {
+  min-height: calc(100vh - 120px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Product Box */
+/* تعديل تنسيق عرض المنتج */
+.product-box {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 40px;
+  max-width: 900px;
+  width: 100%;
+  background: #fff;
+  border-radius: 16px;
+  padding: 40px;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.12);
+  margin: 50px auto; /* يوسط الصفحة */
+  text-align: left;
+}
+
+/* صورة المنتج */
+.product-box img {
+  flex: 1;
+  width: 100%;
+  max-width: 400px;
+  max-height: 350px;
+  object-fit: contain;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+/* تفاصيل المنتج */
+.product-box .product-details {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+/* العنوان */
+.product-box h2 {
+  font-size: 28px;
+  margin-bottom: 15px;
+  color: #222;
+  font-weight: bold;
+}
+
+/* الوصف */
+.product-box p {
+  color: #555;
+  line-height: 1.7;
+  margin-bottom: 20px;
+  font-size: 16px;
+}
+
+/* السعر */
+.product-price {
+  font-size: 24px;
+  font-weight: bold;
+  color: #1d3557;
+  margin-bottom: 20px;
+}
+
+.old-price {
+  text-decoration: line-through;
+  color: #888;
+  margin-right: 10px;
+  font-size: 18px;
+}
+
+/* الأزرار */
+.btn-group {
+  display: flex;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.btn-add, .btn-back {
+  flex: 1;
+  padding: 14px;
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn-add {
+  background: linear-gradient(135deg, #1d3557, #457b9d);
+  color: #fff;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+.btn-add:hover {
+  background: linear-gradient(135deg, #457b9d, #1d3557);
+}
+
+.btn-back {
+  background: #f1f1f1;
+  color: #333;
+}
+.btn-back:hover {
+  background: #ddd;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .product-box {
+    flex-direction: column;
+    text-align: center;
+  }
+  .product-box img {
+    max-width: 100%;
+    margin-bottom: 20px;
+  }
+  .product-box .product-details {
+    text-align: center;
+  }
+}

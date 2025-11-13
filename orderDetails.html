@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <link rel="stylesheet" href="./css/style.css">
+        <link rel="stylesheet" href="./css/home.css" />
+         <link rel="stylesheet" href="./css/cart.css">
+         <!-- Icons -->
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+        <meta charset="utf-8">
+    </head>
+    <body>
+        <header class="header">
+          <a href="./Home.html" class="logo">MyShop</a>
+       
+           <div class="search-box">
+            <input type="text" placeholder="Search products..." id="searchInput">
+            <button id="searchBtn"><i class="fas fa-search"></i></button>
+          </div>
+
+         <div class="header-icons">
+          <a href="./Login&register.html" class="icon-link"><i class="fas fa-user"></i></a>
+          <button class="icon-link" id="cartBtn">
+            <i class="fas fa-shopping-cart"></i>
+            <span id="cartCount">0</span>
+          </button>
+
+          </div>
+        </header>
+        <section style="display: flex;">
+        <article id="YourOrder"  style=" margin-left:10px">
+            <h4>the order has been requsted</h4>
+            <p> order Details:</p>
+            <div id="orderDetails">
+            </div>
+            <div id="OrderTotalPrice"></div>
+            <div>Delivary within 5 days</div>
+         </article>
+         <article id="YourInfo"  style=" padding: 10px;">
+            <h4>Your Information</h4>
+            <div id ="info3" style=" height: 300px;"> </div>
+            
+         </article>
+         </section>
+    <script >
+        let currentUser = localStorage.getItem("currentUser");
+        var orderDet = document.getElementById("orderDetails");
+        var OrderPrice = document.getElementById("OrderTotalPrice")
+        var orderTotalPrice = 0;
+        var cart = JSON.parse(localStorage.getItem("cart_" + currentUser)) || [] ;
+        cart.forEach(product => {
+        
+        orderTotalPrice += product.price * product.qty;
+        var p = document.createElement("p");
+        p.innerHTML =
+         `Product Nam:  ${product.name} <br> Quantity : ${product.qty}x <br>  Price = ${(product.price * product.qty)} EGP <hr>`;
+
+         orderDet.appendChild(p);
+        });
+
+      var pPrice = document.createElement("p");
+      pPrice.innerText = `Total Price =  ${orderTotalPrice} EGP`;
+       OrderPrice.appendChild(pPrice);
+      
+
+        var para =document.getElementById("info3");
+        let parse = new URLSearchParams(window.location.search)
+        let name =parse.get("Fname") + " " +  parse.get("Lname");
+        let address = parse.get("Cety") +" "+ parse.get("Address");
+        let phone = parse.get("Phone");
+        para.innerHTML =`Full Name is ${name} <br> Adress is ${address}<br> Phone is ${phone}`;
+       
+
+    </script>
+    </body>
+</html>
